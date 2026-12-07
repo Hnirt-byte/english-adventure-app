@@ -1,0 +1,70 @@
+{
+ "format": "ea-content-index",
+ "indexVersion": 1,
+ "files": [
+  {
+   "kind": "catalog",
+   "id": "catalog",
+   "contentVersion": "a51acfcaff54",
+   "path": "content/catalog@a51acfcaff54.json",
+   "sha256": "a51acfcaff54676350c5ee5a5259787ab8cde2f2e981ccb2cd209e8ead4b8ae1",
+   "bytes": 76501
+  },
+  {
+   "kind": "lexical-pack",
+   "id": "ea-en-fr-bridge-001",
+   "contentVersion": "0.1.4",
+   "path": "content/ea-en-fr-bridge-001@0.1.4.json",
+   "sha256": "9a635568eb07344269cb243b25348fa631e29f6195aa9d2616b83d22a29c40df",
+   "bytes": 61163
+  },
+  {
+   "kind": "lexical-pack",
+   "id": "ea-en-fr-expedition-002",
+   "contentVersion": "0.1.2",
+   "path": "content/ea-en-fr-expedition-002@0.1.2.json",
+   "sha256": "bc1fcb61bf35cb7c8d3f0432de594b46eee69e82431c76364fcfc2f96030602d",
+   "bytes": 92427
+  },
+  {
+   "kind": "lexical-pack",
+   "id": "ea-en-fr-expedition-003",
+   "contentVersion": "0.1.6",
+   "path": "content/ea-en-fr-expedition-003@0.1.6.json",
+   "sha256": "6adb6a8d12c25e889c5f06ee4fb4b0213c263c936b4b8c0c0021069bb8d89083",
+   "bytes": 139996
+  },
+  {
+   "kind": "lexical-pack",
+   "id": "ea-en-fr-expedition-004",
+   "contentVersion": "0.1.6",
+   "path": "content/ea-en-fr-expedition-004@0.1.6.json",
+   "sha256": "47f1d525e47c79fafe8afa4b512343ae0de3e4937c2814ba01240607b3e4762e",
+   "bytes": 205249
+  },
+  {
+   "kind": "lexical-pack",
+   "id": "ea-scenes-001",
+   "contentVersion": "0.4.1",
+   "path": "content/ea-scenes-001@0.4.1.json",
+   "sha256": "5542688823fdea4c599ecccdb81ee1b6a65c5935f53a35e4caafcfb088eddbd3",
+   "bytes": 13650
+  },
+  {
+   "kind": "game-pack",
+   "id": "ea-games-demo-001",
+   "contentVersion": "0.2.0",
+   "path": "content/ea-games-demo-001@0.2.0.json",
+   "sha256": "e91bc73f38a21d49fddb3ee29a9892f023af42d53bcb8314137d3d616bcdffb9",
+   "bytes": 3266
+  },
+  {
+   "kind": "game-pack",
+   "id": "ea-games-lotb-001",
+   "contentVersion": "0.6.8",
+   "path": "content/ea-games-lotb-001@0.6.8.json",
+   "sha256": "76dda46940b1071c4f4c91a615c21a8d6c8d155aa4db3ade1e25840b2860d989",
+   "bytes": 48741
+  }
+ ]
+}

@@ -1,0 +1,536 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "world-a1",
+      "path": "assets/worlds/a1.webp",
+      "width": 506,
+      "height": 506,
+      "altFr": "Port tropical au lever du soleil",
+      "origin": "generated-original-2026-12-03",
+      "role": "region-card"
+    },
+    {
+      "id": "world-a2",
+      "path": "assets/worlds/a2.webp",
+      "width": 506,
+      "height": 506,
+      "altFr": "Sentier de jungle et cascade",
+      "origin": "generated-original-2026-12-03",
+      "role": "region-card"
+    },
+    {
+      "id": "world-b1",
+      "path": "assets/worlds/b1.webp",
+      "width": 506,
+      "height": 506,
+      "altFr": "Ville riveraine aux lanternes",
+      "origin": "generated-original-2026-12-03",
+      "role": "region-card"
+    },
+    {
+      "id": "world-b2",
+      "path": "assets/worlds/b2.webp",
+      "width": 506,
+      "height": 506,
+      "altFr": "Station alpine dans les montagnes",
+      "origin": "generated-original-2026-12-03",
+      "role": "region-card"
+    },
+    {
+      "id": "world-c1",
+      "path": "assets/worlds/c1.webp",
+      "width": 506,
+      "height": 506,
+      "altFr": "Métropole et fleuve au crépuscule",
+      "origin": "generated-original-2026-12-03",
+      "role": "region-card"
+    },
+    {
+      "id": "world-c2",
+      "path": "assets/worlds/c2.webp",
+      "width": 506,
+      "height": 506,
+      "altFr": "Observatoire au-dessus des nuages",
+      "origin": "generated-original-2026-12-03",
+      "role": "region-card"
+    },
+    {
+      "id": "lantern-river",
+      "path": "assets/scenes/lantern-river.webp",
+      "width": 508,
+      "height": 508,
+      "altFr": "Rivière et lanternes",
+      "origin": "generated-original-workbook-reuse",
+      "role": "scene-card"
+    },
+    {
+      "id": "rice-terraces",
+      "path": "assets/scenes/rice-terraces.webp",
+      "width": 508,
+      "height": 508,
+      "altFr": "Rizières en terrasses",
+      "origin": "generated-original-workbook-reuse",
+      "role": "scene-card"
+    },
+    {
+      "id": "traveller",
+      "path": "assets/scenes/traveller.webp",
+      "width": 508,
+      "height": 508,
+      "altFr": "Voyageur dans une ruelle",
+      "origin": "generated-original-workbook-reuse",
+      "role": "scene-card"
+    },
+    {
+      "id": "journal",
+      "path": "assets/scenes/journal.webp",
+      "width": 508,
+      "height": 508,
+      "altFr": "Carnet et boussole",
+      "origin": "generated-original-workbook-reuse",
+      "role": "scene-card"
+    },
+    {
+      "id": "dock",
+      "path": "assets/scenes/dock.webp",
+      "width": 508,
+      "height": 508,
+      "altFr": "Embarcadère au crépuscule",
+      "origin": "generated-original-workbook-reuse",
+      "role": "scene-card"
+    },
+    {
+      "id": "field-desk",
+      "path": "assets/scenes/field-desk.webp",
+      "width": 508,
+      "height": 508,
+      "altFr": "Carnet et accessoires d’exploration",
+      "origin": "generated-original-workbook-reuse",
+      "role": "scene-card"
+    },
+    {
+      "id": "field-table",
+      "path": "assets/scenes/field-table.webp",
+      "width": 1536,
+      "height": 1024,
+      "altFr": "Table au bord de la rivière, carnet ouvert, thé, lanterne, chapeau conique et boussole",
+      "origin": "generated-original-workbook-reuse",
+      "role": "word-hunter"
+    },
+    {
+      "id": "brand-compass",
+      "path": "assets/brand/compass.svg",
+      "width": 512,
+      "height": 512,
+      "altFr": "Boussole English Adventure",
+      "origin": "original-vector",
+      "role": "logo"
+    },
+    {
+      "id": "icon-192",
+      "path": "assets/brand/icon-192.png",
+      "width": 192,
+      "height": 192,
+      "altFr": "Icône English Adventure",
+      "origin": "original-vector",
+      "role": "pwa-icon"
+    },
+    {
+      "id": "icon-512",
+      "path": "assets/brand/icon-512.png",
+      "width": 512,
+      "height": 512,
+      "altFr": "Icône English Adventure",
+      "origin": "original-vector",
+      "role": "pwa-icon"
+    },
+    {
+      "id": "first-step",
+      "path": "assets/rewards/first-step.svg",
+      "width": 512,
+      "height": 512,
+      "altFr": "Premier pas",
+      "origin": "original-vector",
+      "role": "reward"
+    },
+    {
+      "id": "time-traveller",
+      "path": "assets/rewards/time-traveller.svg",
+      "width": 512,
+      "height": 512,
+      "altFr": "Time Traveller",
+      "origin": "original-vector",
+      "role": "reward"
+    },
+    {
+      "id": "word-hunter",
+      "path": "assets/rewards/word-hunter.svg",
+      "width": 512,
+      "height": 512,
+      "altFr": "Word Hunter",
+      "origin": "original-vector",
+      "role": "reward"
+    },
+    {
+      "id": "summit",
+      "path": "assets/rewards/summit.svg",
+      "width": 512,
+      "height": 512,
+      "altFr": "Sommet",
+      "origin": "original-vector",
+      "role": "reward"
+    },
+    {
+      "id": "badge-listener",
+      "path": "assets/rewards/badge-listener.svg",
+      "width": 512,
+      "height": 512,
+      "altFr": "Badge Oreille attentive : ondes sonores et casque",
+      "origin": "original-vector-2026-12-03",
+      "role": "reward"
+    },
+    {
+      "id": "badge-negotiator",
+      "path": "assets/rewards/badge-negotiator.svg",
+      "width": 512,
+      "height": 512,
+      "altFr": "Badge Négociateur : deux bulles de conversation",
+      "origin": "original-vector-2026-12-03",
+      "role": "reward"
+    },
+    {
+      "id": "badge-escape-artist",
+      "path": "assets/rewards/badge-escape-artist.svg",
+      "width": 512,
+      "height": 512,
+      "altFr": "Badge Maître de l’évasion : serrure et clé ancienne",
+      "origin": "original-vector-2026-12-03",
+      "role": "reward"
+    },
+    {
+      "id": "badge-regular",
+      "path": "assets/rewards/badge-regular.svg",
+      "width": 512,
+      "height": 512,
+      "altFr": "Badge Carnet de route : journal ouvert et plume",
+      "origin": "original-vector-2026-12-03",
+      "role": "reward"
+    },
+    {
+      "id": "item-compass",
+      "path": "assets/rewards/item-compass.svg",
+      "width": 512,
+      "height": 512,
+      "altFr": "Boussole de laiton ouvragée, aiguille rouge et ivoire",
+      "origin": "original-vector-2026-12-03",
+      "role": "reward"
+    },
+    {
+      "id": "item-hat",
+      "path": "assets/rewards/item-hat.svg",
+      "width": 512,
+      "height": 512,
+      "altFr": "Chapeau conique de voyage en paille tressée",
+      "origin": "original-vector-2026-12-03",
+      "role": "reward"
+    },
+    {
+      "id": "item-lantern",
+      "path": "assets/rewards/item-lantern.svg",
+      "width": 512,
+      "height": 512,
+      "altFr": "Lanterne de rivière en cuivre, verre ambré",
+      "origin": "original-vector-2026-12-03",
+      "role": "reward"
+    },
+    {
+      "id": "item-postcard",
+      "path": "assets/rewards/item-postcard.svg",
+      "width": 512,
+      "height": 512,
+      "altFr": "Carte postale ancienne illustrée d’une baie et de montagnes",
+      "origin": "original-vector-2026-12-03",
+      "role": "reward"
+    },
+    {
+      "id": "item-journal",
+      "path": "assets/rewards/item-journal.svg",
+      "width": 512,
+      "height": 512,
+      "altFr": "Carnet de terrain en cuir avec fermoir et boussole gravée",
+      "origin": "original-vector-2026-12-03",
+      "role": "reward"
+    },
+    {
+      "id": "item-map",
+      "path": "assets/rewards/item-map.svg",
+      "width": 512,
+      "height": 512,
+      "altFr": "Carte de région pliée sur parchemin, tracé de rivière et chemin",
+      "origin": "original-vector-2026-12-03",
+      "role": "reward"
+    },
+    {
+      "id": "world-map-hd",
+      "path": "assets/worlds/world-map-hd.webp",
+      "width": 1600,
+      "height": 2240,
+      "altFr": "Carte illustrée des six régions, du port tropical à l’observatoire alpin",
+      "origin": "generated-original-2026-12-03",
+      "role": "world-map"
+    },
+    {
+      "id": "region-hero-b1",
+      "path": "assets/worlds/region-hero-b1.webp",
+      "width": 1600,
+      "height": 900,
+      "altFr": "Ville riveraine aux lanternes, barques et pont couvert au crépuscule",
+      "origin": "generated-original-2026-12-03",
+      "role": "region-hero"
+    },
+    {
+      "id": "region-hero-b2",
+      "path": "assets/worlds/region-hero-b2.webp",
+      "width": 1600,
+      "height": 900,
+      "altFr": "Vallée alpine, chalets et train rouge franchissant un viaduc, au pied des sommets enneigés",
+      "origin": "generated-original-2026-12-03",
+      "role": "region-hero"
+    },
+    {
+      "id": "character-guide",
+      "path": "assets/characters/character-guide.webp",
+      "width": 768,
+      "height": 768,
+      "altFr": "Guide de voyage, expression neutre",
+      "origin": "generated-original-character-atlas-2026-12-03",
+      "role": "character"
+    },
+    {
+      "id": "character-site-manager",
+      "path": "assets/characters/character-site-manager.webp",
+      "width": 768,
+      "height": 768,
+      "altFr": "Chef de chantier, expression neutre",
+      "origin": "generated-original-character-atlas-2026-12-03",
+      "role": "character"
+    },
+    {
+      "id": "character-receptionist",
+      "path": "assets/characters/character-receptionist.webp",
+      "width": 768,
+      "height": 768,
+      "altFr": "Réceptionniste d’hôtel, expression neutre",
+      "origin": "generated-original-character-atlas-2026-12-03",
+      "role": "character"
+    },
+    {
+      "id": "character-escape-keeper",
+      "path": "assets/characters/character-escape-keeper.webp",
+      "width": 768,
+      "height": 768,
+      "altFr": "Gardien des missions, expression neutre",
+      "origin": "generated-original-character-atlas-2026-12-03",
+      "role": "character"
+    },
+    {
+      "id": "character-guide-warm",
+      "path": "assets/characters/character-guide-warm.webp",
+      "width": 768,
+      "height": 768,
+      "altFr": "Guide de voyage, expression chaleureuse",
+      "origin": "generated-original-character-atlas-2026-12-03",
+      "role": "character"
+    },
+    {
+      "id": "character-site-manager-warm",
+      "path": "assets/characters/character-site-manager-warm.webp",
+      "width": 768,
+      "height": 768,
+      "altFr": "Chef de chantier, expression chaleureuse",
+      "origin": "generated-original-character-atlas-2026-12-03",
+      "role": "character"
+    },
+    {
+      "id": "character-receptionist-warm",
+      "path": "assets/characters/character-receptionist-warm.webp",
+      "width": 768,
+      "height": 768,
+      "altFr": "Réceptionniste d’hôtel, expression chaleureuse",
+      "origin": "generated-original-character-atlas-2026-12-03",
+      "role": "character"
+    },
+    {
+      "id": "character-escape-keeper-warm",
+      "path": "assets/characters/character-escape-keeper-warm.webp",
+      "width": 768,
+      "height": 768,
+      "altFr": "Gardien des missions, expression chaleureuse",
+      "origin": "generated-original-character-atlas-2026-12-03",
+      "role": "character"
+    },
+    {
+      "id": "character-guide-concerned",
+      "path": "assets/characters/character-guide-concerned.webp",
+      "width": 768,
+      "height": 768,
+      "altFr": "Guide de voyage, expression préoccupée",
+      "origin": "generated-original-character-atlas-2026-12-03",
+      "role": "character"
+    },
+    {
+      "id": "character-site-manager-concerned",
+      "path": "assets/characters/character-site-manager-concerned.webp",
+      "width": 768,
+      "height": 768,
+      "altFr": "Chef de chantier, expression préoccupée",
+      "origin": "generated-original-character-atlas-2026-12-03",
+      "role": "character"
+    },
+    {
+      "id": "character-receptionist-concerned",
+      "path": "assets/characters/character-receptionist-concerned.webp",
+      "width": 768,
+      "height": 768,
+      "altFr": "Réceptionniste d’hôtel, expression préoccupée",
+      "origin": "generated-original-character-atlas-2026-12-03",
+      "role": "character"
+    },
+    {
+      "id": "character-escape-keeper-concerned",
+      "path": "assets/characters/character-escape-keeper-concerned.webp",
+      "width": 768,
+      "height": 768,
+      "altFr": "Gardien des missions, expression préoccupée",
+      "origin": "generated-original-character-atlas-2026-12-03",
+      "role": "character"
+    },
+    {
+      "id": "scene-market",
+      "path": "assets/scenes/scene-market.webp",
+      "width": 1536,
+      "height": 1024,
+      "altFr": "Barque marchande sur un marché flottant du Mékong, fruits tropicaux et matériel de navigation",
+      "origin": "generated-original-2026-12-03",
+      "role": "observation-scene"
+    },
+    {
+      "id": "scene-station",
+      "path": "assets/scenes/scene-station.webp",
+      "width": 1536,
+      "height": 1024,
+      "altFr": "Quai de gare alpine, train rouge et crème, horloge, bagages et banc",
+      "origin": "generated-original-2026-12-04",
+      "role": "observation-scene"
+    },
+    {
+      "id": "scene-worksite",
+      "path": "assets/scenes/scene-worksite.webp",
+      "width": 1536,
+      "height": 1024,
+      "altFr": "Chantier de bâtiment alpin avec grue, échafaudage, échelle, équipements et outils",
+      "origin": "generated-original-2026-12-04",
+      "role": "observation-scene"
+    },
+    {
+      "id": "bg-hunter",
+      "path": "assets/backgrounds/bg-hunter.webp",
+      "width": 1600,
+      "height": 600,
+      "altFr": "Cabinet d’exploration, collections naturalistes, lanterne et globe",
+      "origin": "generated-original-2026-12-04",
+      "role": "game-background"
+    },
+    {
+      "id": "bg-roots",
+      "path": "assets/backgrounds/bg-roots.webp",
+      "width": 1600,
+      "height": 600,
+      "altFr": "Bibliothèque botanique, herbiers, racines et instruments d’observation",
+      "origin": "generated-original-2026-12-04",
+      "role": "game-background"
+    },
+    {
+      "id": "bg-dialogue",
+      "path": "assets/backgrounds/bg-dialogue.webp",
+      "width": 1600,
+      "height": 600,
+      "altFr": "Salon de voyageurs, fauteuil, cartes et correspondance",
+      "origin": "generated-original-2026-12-04",
+      "role": "game-background"
+    },
+    {
+      "id": "bg-escape",
+      "path": "assets/backgrounds/bg-escape.webp",
+      "width": 1600,
+      "height": 600,
+      "altFr": "Sanctuaire de pierre, portes sculptées, mécanismes et lanternes",
+      "origin": "generated-original-2026-12-04",
+      "role": "game-background"
+    },
+    {
+      "id": "bg-listening",
+      "path": "assets/backgrounds/bg-listening.webp",
+      "width": 1600,
+      "height": 600,
+      "altFr": "Station radio d’expédition, récepteur, microphone et magnétophone",
+      "origin": "generated-original-2026-12-04",
+      "role": "game-background"
+    },
+    {
+      "id": "bg-time-shift",
+      "path": "assets/backgrounds/bg-time-shift.webp",
+      "width": 1600,
+      "height": 600,
+      "altFr": "Atelier d’horlogerie, pendule, sabliers et engrenages",
+      "origin": "generated-original-2026-12-04",
+      "role": "game-background"
+    },
+    {
+      "id": "bg-builder",
+      "path": "assets/backgrounds/bg-builder.webp",
+      "width": 1600,
+      "height": 600,
+      "altFr": "Atelier du cartographe, cartes, globe et instruments de dessin",
+      "origin": "generated-original-2026-12-04",
+      "role": "game-background"
+    },
+    {
+      "id": "region-hero-a1",
+      "path": "assets/worlds/region-hero-a1.webp",
+      "width": 1600,
+      "height": 900,
+      "altFr": "Port tropical au lever du soleil, quai en bois, maisons et voiliers traditionnels",
+      "origin": "generated-original-2026-12-04",
+      "role": "region-hero"
+    },
+    {
+      "id": "region-hero-a2",
+      "path": "assets/worlds/region-hero-a2.webp",
+      "width": 1600,
+      "height": 900,
+      "altFr": "Forêt tropicale, passerelle suspendue, rivière et cascades",
+      "origin": "generated-original-2026-12-04",
+      "role": "region-hero"
+    },
+    {
+      "id": "region-hero-c1",
+      "path": "assets/worlds/region-hero-c1.webp",
+      "width": 1600,
+      "height": 900,
+      "altFr": "Métropole cosmopolite, quais urbains, tours contemporaines et bateau de promenade",
+      "origin": "generated-original-2026-12-04",
+      "role": "region-hero"
+    },
+    {
+      "id": "region-hero-c2",
+      "path": "assets/worlds/region-hero-c2.webp",
+      "width": 1600,
+      "height": 900,
+      "altFr": "Observatoire alpin au crépuscule, coupole de cuivre et sommets enneigés",
+      "origin": "generated-original-2026-12-04",
+      "role": "region-hero"
+    }
+  ]
+}
